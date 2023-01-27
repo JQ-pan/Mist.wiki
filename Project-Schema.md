@@ -30,9 +30,18 @@
 
 - index on title
 - index on featured, default false
-- price in cents
 
-## Purchases
+## Cart
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| game_id     | integer   | not null, foreign key |
+| buyer_id    | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+- joins table between users and games
+- indexes on buyer_id and game_id, presence: true
+
+## Owned Games
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | buyer_id    | integer   | not null, indexed, foreign key |
@@ -54,5 +63,4 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 - indexes on author_id and game_id, presence: true
-- index on [author_id, game_id]
-- 
+- index on [author_id, game_id], presence: true
