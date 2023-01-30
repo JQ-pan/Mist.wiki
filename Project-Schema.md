@@ -38,15 +38,24 @@
 | buyer_id    | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
 - joins table between users and games
 - indexes on buyer_id and game_id, presence: true
+- index on [buyer_id, game_id], presence: true, unique: true
+- A user can only have a game once in the cart.
 
-## Owned Games
+## Library
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| buyer_id    | integer   | not null, indexed, foreign key |
+| game_id    | integer   | not null, indexed, foreign key |
+| owner_id    | integer   | not null, foreign key          |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
-- indexes on buyer_id, presence: true
+- joins table between users and games
+- indexes on owner_id and game_id, presence: true
+- index on [owner_id, game_id], presence: true, unique: true
+- A user can only have a game once in the library.
 
 ## Reviews 
 | column name | data type | details                        |
