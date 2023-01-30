@@ -45,13 +45,8 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | buyer_id    | integer   | not null, indexed, foreign key |
-| game_id     | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
 
-- joins table between users and games
-- indexes on buyer_id and game_id, presence: true
-- index on [buyer_id, game_id], unique: true
+- indexes on buyer_id, presence: true
 
 ## Reviews 
 | column name | data type | details                        |
