@@ -4,6 +4,7 @@
 3. Game Listings
 4. Shopping Cart
 5. Game Library
-Bonus: Reviews
-Bonus: Search Bar
-Bonus: Wish List
+
+- Bonus: Reviews
+- Bonus: Search Bar
+- Bonus: Wish List
