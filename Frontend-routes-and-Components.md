@@ -1,1 +1,27 @@
--- coming soon --
+# Frontend Routes
+- `/`
+    - Nav Bar
+    - Search
+- `/login`
+    - SessionForm
+- `/signup`
+    - SessionForm
+- `/games`
+    - GamesIndex
+    - GamesIndexItem
+
+- `/games/:id`
+    - GameDetails
+    - ReviewsIndex
+    - ReviewsIndexItem
+    - ReviewForm
+- `/cart`
+    - CartIndex
+    - CartIndexItem
+    - CartForm
+       - AddGame
+       - RemoveGame
+- `/user`
+    - UserProfile
+    - OwnedGamesIndex
+    - OwnedGamesIndexItem
