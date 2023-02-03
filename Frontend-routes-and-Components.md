@@ -7,21 +7,20 @@
 - `/signup`
     - SessionForm
 - `/games`
-    - GamesIndex
-    - GamesIndexItem
-
+    - `GamesIndex`
+    - `GamesIndexItem`
 - `/games/:id`
-    - GameDetails
-    - ReviewsIndex
-    - ReviewsIndexItem
-    - ReviewForm
+    - `GameDetails`
+    - `ReviewsIndex`
+    - `ReviewsIndexItem`
+    - `ReviewForm`
 - `/cart`
-    - CartIndex
-    - CartIndexItem
-    - CartForm
-       - AddGame
-       - RemoveGame
+    - `CartIndex`
+    - `CartIndexItem`
+    - `CartForm`
+       - `AddGame`
+       - `RemoveGame`
 - `/user`
-    - UserProfile
-    - OwnedGamesIndex
-    - OwnedGamesIndexItem
+    - `UserProfile`
+    - `OwnedGamesIndex`
+    - `OwnedGamesIndexItem`
