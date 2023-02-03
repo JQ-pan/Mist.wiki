@@ -1,6 +1,6 @@
 # Project Schema
 ## Users
-| column name     | data type | details                   |
+| `column name`   |`data type`| `details`                 |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
@@ -15,7 +15,7 @@
 - index on session_token: unique, true
 
 ## Games
-| column name  | data type | details                          |
+| `column name`|`data type`| `details`                        |
 |--------------|-----------|----------------------------------|
 | id           | integer   | not null                         |
 | title        | string    | not null, indexed                |
@@ -32,7 +32,7 @@
 - index on featured, default false
 
 ## Cart
-| column name | data type | details               |
+|`column name`|`data type`| `details`             |
 |-------------|-----------|-----------------------|
 | game_id     | integer   | not null, foreign key |
 | buyer_id    | integer   | not null, foreign key |
@@ -45,9 +45,9 @@
 - A user can only have a game once in the cart.
 
 ## Library
-| column name | data type | details                        |
+|`column name`|`data type`| `details`                      |
 |-------------|-----------|--------------------------------|
-| game_id    | integer   | not null, indexed, foreign key |
+| game_id     | integer   | not null, indexed, foreign key |
 | owner_id    | integer   | not null, foreign key          |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -58,7 +58,7 @@
 - A user can only have a game once in the library.
 
 ## Reviews 
-| column name | data type | details                        |
+|`column name`|`data type`| `details`                      |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null                       |
 | author_id   | integer   | not null, indexed, foreign key |
